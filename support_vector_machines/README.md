@@ -32,12 +32,15 @@ Built in MATLAB using the `svmtrain` function and a custom GUI.
 - Among methods, SMO produced the smallest margin, while LS produced the largest.
 
 ## 📷 Screenshots
+<div align="center">
+
 ![GUI Interface](Screenshot/User%20Interface%20Program.png)  
 ![Linear Kernel Results](Screenshot/Hasil%20Linear_SMO.png)  
 ![Quadratic Kernel Results](Screenshot/Hasil%20Quadratic_SMO.png)  
 ![Polynomial Kernel Results](Screenshot/Hasil%20Polynomial_SMO.png)  
 ![Gaussian Kernel Results](Screenshot/Hasil%20Radial%20Basic_SMO.png)
 ![Multilayer Kernel Results](Screenshot/Hasil%20Multilayer_SMO.png)
+</div>
 
 ## 📄 Notes
 - Requires MATLAB or MATLAB Runtime to run  

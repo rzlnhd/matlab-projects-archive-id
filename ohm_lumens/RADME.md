@@ -25,7 +25,10 @@ It demonstrates two electrical engineering concepts using MATLAB GUI:
 - **Output**: Required lamps ≈ 1.07  
 
 ## 📷 Screenshots
+<div align="center">
+
 ![GUI Preview and Result](Screenshot/GUI_preview.png)
+</div>
 
 ## 📄 Notes
 - Program name and directory follow the course subject: **PnS (Permodelan & Simulasi)**.  

@@ -22,12 +22,15 @@ Built in MATLAB using the Neural Network Toolbox and GUI (GUIDE).
 - Simulation outputs closely matched expected motor speeds
 
 ## 📷 Screenshots
+<div align="center">
+
 ![GUI Interface](Screenshot/Antarmuka%20Program.png)
 ![Training Result](Screenshot/Hasil%20Neural%20Network%20Training.png)  
 ![Training State Result](Screenshot/Hasil%20Training%20State%20Neural%20Network%20Training.png)
 ![Performance Plot](Screenshot/Hasil%20Performance%20Neural%20Network%20Training.png)  
 ![Regression Plot](Screenshot/Hasil%20Regression%20Neural%20Network%20Training.png)
 ![Simulation Result](Screenshot/Hasil%20Simulasi%20ANN.png)
+</div>
 
 ## 📄 Notes
 - Requires MATLAB or MATLAB Runtime to run  

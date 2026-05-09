@@ -1,4 +1,11 @@
+<div align="center">
+
 # MATLAB Projects Archive (ID)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+![Language: MATLAB](https://img.shields.io/badge/language-MATLAB-orange.svg)
+![Repo Size](https://img.shields.io/github/repo-size/rzlnhd/matlab-projects-archive-id)
+![Last Commit](https://img.shields.io/github/last-commit/rzlnhd/matlab-projects-archive-id)
+</div>
 
 A collection of MATLAB applications built during college coursework, covering **engineering simulations** and **machine learning concepts**.  
 Projects include Artificial Neural Networks (ANN), Support Vector Machines (SVM), and a Modeling & Simulation (PnS) demo for Ohm’s Law and Lumens Theorem.
@@ -30,10 +37,15 @@ Projects include Artificial Neural Networks (ANN), Support Vector Machines (SVM)
 
 ## 📷 Screenshots
 Each project folder includes screenshots of the GUI and results.  
-Example:  
+Example:
+
+<div align="center">
+
 ![ANN GUI](artificial_neural_network/Screenshot/Antarmuka%20Program.png)  
 ![SVM GUI](support_vector_machines/Screenshot/User%20Interface%20Program.png)  
 ![PnS GUI](ohm_lumens/Screenshot/GUI_preview.png)
+
+</div>
 
 ---
 
